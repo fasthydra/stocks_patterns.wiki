@@ -1,1 +1,9 @@
 Welcome to the stocks_patterns wiki!
+
+Данный проект является учебным и реализуется в рамках соревнования на платформе ods.ai (ссылка на соревнование https://ods.ai/tracks/ml-in-production-spring-23).
+
+Техническое задание вы можете посмотреть по ссылке [Техническое задание](https://github.com/fasthydra/stocks_patterns/wiki/%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5_%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5).
+
+Авторы:
+[Алексей](https://github.com/fasthydra),
+[Николай](https://github.com/Nikc-mk)
