@@ -7,3 +7,17 @@ Welcome to the stocks_patterns wiki!
 Авторы:
 [Алексей](https://github.com/fasthydra),
 [Николай](https://github.com/Nikc-mk)
+
+Проверка линтерами локально [black, isort, flake8, mypy](https://github.com/fasthydra/stocks_patterns/blob/master/.pre-commit-config.yaml)
+
+Проверка линтерами на github при push и pull_request [black, isort, flake8, mypy](https://github.com/fasthydra/stocks_patterns/blob/master/.github/workflows/pre-commit.yaml)
+
+Проверка [Black](https://github.com/fasthydra/stocks_patterns/blob/master/.github/workflows/black_check.yaml) на github при push и pull_request
+
+Проверка [Flake8](https://github.com/fasthydra/stocks_patterns/blob/master/.github/workflows/flake8_check.yaml) на github при push и pull_request в ветку master
+
+Настроить [DVC для хранения данных в S3](https://github.com/fasthydra/stocks_patterns/blob/master/dvc.yaml) и для запуска пайплайна
+
+Сохранить зависимости проекта в соответствующем вашему [менеджеру зависимостей](https://github.com/fasthydra/stocks_patterns/blob/master/pyproject.toml) формате 
+
+
