@@ -18,6 +18,8 @@ Welcome to the stocks_patterns wiki!
 
 Настроить [DVC для хранения данных в S3](https://github.com/fasthydra/stocks_patterns/blob/master/dvc.yaml) и для запуска пайплайна
 
-Сохранить зависимости проекта в соответствующем вашему [менеджеру зависимостей](https://github.com/fasthydra/stocks_patterns/blob/master/pyproject.toml) формате 
+Сохранить зависимости проекта в соответствующем вашему [менеджеру зависимостей](https://github.com/fasthydra/stocks_patterns/blob/master/pyproject.toml) формате
+
+[CLI](https://github.com/fasthydra/stocks_patterns/blob/master/src/data/load_data_from_moex.py) вызывается командой load_data или poetry run load_data
 
 
