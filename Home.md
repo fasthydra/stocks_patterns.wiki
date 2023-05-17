@@ -21,6 +21,6 @@ Welcome to the stocks_patterns wiki!
 Сохранить зависимости проекта в соответствующем вашему [менеджеру зависимостей](https://github.com/fasthydra/stocks_patterns/blob/master/pyproject.toml) формате
 
 [CLI](https://github.com/fasthydra/stocks_patterns/blob/master/src/data/load_data_from_moex.py) вызывается командой load_data или poetry run load_data.  
-Все модули, которые могут вызывать из командной строки, размещаются строго в каталоге [/workflows](https://github.com/fasthydra/stocks_patterns/workflows).
+Все модули, которые могут вызывать из командной строки, размещаются строго в каталоге [/workflows](https://github.com/fasthydra/stocks_patterns/tree/master/workflows).
 
 
